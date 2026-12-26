@@ -1,6 +1,25 @@
-# C++
+# cpp
 
-## General requirements
+> The 42 C++ modules (00 to 09), in C++98.
+
+42 School work.
+
+## Build / Setup
+
+Each exercise has its own `Makefile`:
+
+```sh
+cd module_0/ex00
+make
+```
+
+## Structure
+
+`module_0/` to `module_9/` hold one folder per exercise (`ex00`, `ex01`, ...) and the module subject (`en.subject.pdf`). `.vscode/` has snippets and build tasks.
+
+## Notes
+
+### General requirements
 
 - Compile with: `c++`
 - Flags: `-std=c++98 -Wall -Wextra -Werror`
@@ -37,12 +56,12 @@ If the example shows a requirement, it is mandatory, even if it is not specified
 When allocating **memory** by using `new` or `new[]`, you must free it with `delete` or `delete[]`.
 
 
-## Module 00
+### Module 00
 
 
-## Module 06
+### Module 06
 
-### ex00
+#### ex00
 `./convert 47hello`
 `./convert 47.`
 `./convert 47.f`
